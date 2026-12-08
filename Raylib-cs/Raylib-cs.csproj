@@ -33,10 +33,6 @@
         <None Include="Raylib-cs.targets" Pack="true" PackagePath="buildTransitive\Raylib-cs.targets"/>
     </ItemGroup>
 
-    <ItemGroup>
-        <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All"/>
-    </ItemGroup>
-
     <!-- Import Build Props -->
     <Import Project="./Build.props" Condition="Exists('./Build.props')"/>
     <PropertyGroup Condition="'$(TargetRaylibTag)' == ''">
